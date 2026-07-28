@@ -6,7 +6,7 @@ A clean, minimal to-do list web app built with vanilla HTML, CSS, and JavaScript
 
 ![Preview](./preview.png)
 
-[Report Bug](#) • [Request Feature](#)
+[Report Bug](https://github.com/Meet8630/todo-app/issues) • [Request Feature](https://github.com/Meet8630/todo-app/issues)
 
 </div>
 
@@ -28,8 +28,8 @@ A clean, minimal to-do list web app built with vanilla HTML, CSS, and JavaScript
 No build tools. Just open `index.html` in a browser.
 
 ```bash
-git clone https://github.com/<username>/<repo>.git
-cd <repo>
+git clone https://github.com/Meet8630/todo-app.git
+cd todo-app
 open index.html   # or just double-click index.html
 ```
 
@@ -64,16 +64,6 @@ Clicks on the `<ul>` toggle a `.checked` class on the `<li>`, or remove it if th
 
 ---
 
-## 🗺️ Roadmap
-
-- Edit task on double-click
-- Filter: All / Active / Completed
-- Task counter (`3 items left`)
-- Dark mode toggle 🌙
-- Drag-and-drop reorder
-
----
-
 ## 🤝 Contributing
 
 PRs welcome. Fork → branch → commit → push → open PR.
@@ -88,7 +78,7 @@ MIT — see `LICENSE`.
 
 ## 👤 Author
 
-**Meet** — [@<username>](https://github.com/<username>)
+**Meet** — [@Meet8630](https://github.com/Meet8630)
 
 ---
 
